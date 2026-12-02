@@ -1,0 +1,3 @@
+[submodule "vendor/bambu-mcp"]
+	path = vendor/bambu-mcp
+	url = https://github.com/schwarztim/bambu-mcp.git
